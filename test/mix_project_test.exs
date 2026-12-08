@@ -65,7 +65,7 @@ defmodule Harness.AgentAdapter.MixProjectTest do
   describe "sync-agents-md lookup" do
     test "search order is operator checkout, then Claude marketplace, then grok cache" do
       assert MixProject.sync_agents_md_search_locations() == [
-               "~/_DATA/code/claude-marketplace/scripts/sync-agents-md.sh",
+               "/src/ZenHive/claude-marketplace/scripts/sync-agents-md.sh",
                "~/.claude/plugins/marketplaces/zenhive/scripts/sync-agents-md.sh",
                "~/.grok/marketplace-cache/*/scripts/sync-agents-md.sh"
              ]
@@ -75,7 +75,7 @@ defmodule Harness.AgentAdapter.MixProjectTest do
       [operator, zenhive | rest] = MixProject.sync_agents_md_candidates()
 
       assert operator ==
-               Path.expand("~/_DATA/code/claude-marketplace/scripts/sync-agents-md.sh")
+               Path.expand("/src/ZenHive/claude-marketplace/scripts/sync-agents-md.sh")
 
       assert zenhive ==
                Path.expand("~/.claude/plugins/marketplaces/zenhive/scripts/sync-agents-md.sh")

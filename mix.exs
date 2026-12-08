@@ -195,7 +195,7 @@ defmodule Harness.AgentAdapter.MixProject do
     ]
   end
 
-  @sync_agents_md_operator "~/_DATA/code/claude-marketplace/scripts/sync-agents-md.sh"
+  @sync_agents_md_operator "/src/ZenHive/claude-marketplace/scripts/sync-agents-md.sh"
   @sync_agents_md_claude "~/.claude/plugins/marketplaces/zenhive/scripts/sync-agents-md.sh"
   @sync_agents_md_grok "~/.grok/marketplace-cache/*/scripts/sync-agents-md.sh"
 
